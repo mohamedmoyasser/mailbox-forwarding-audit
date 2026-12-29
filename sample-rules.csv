@@ -1,0 +1,7 @@
+Mailbox,RuleName,Enabled,ForwardTo,RedirectTo,ForwardAsAttachmentTo,DeleteMessage
+ahmed.mostafa@contoso.com,Send to personal,True,{ahmed.private@external.example},,,False
+kareem.fathy@contoso.com,Hide and forward,True,,{collect@external.example},,True
+mona.hassan@contoso.com,Finance to colleague,True,{sara.adel@contoso.com},,,False
+youssef.ibrahim@contoso.com,Vacation forward,True,{youssef.home@external.example},,,False
+nada.kamal@contoso.com,Old rule,False,{old@external.example},,,False
+hr@contoso.com,Notify recruiter,True,{recruiter@partner.example},,,False

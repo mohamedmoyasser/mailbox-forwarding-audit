@@ -1,0 +1,11 @@
+Identity,PrimarySmtpAddress,ForwardingSmtpAddress,ForwardingAddress,DeliverToMailboxAndForward
+ahmed.mostafa@contoso.com,ahmed.mostafa@contoso.com,ahmed.personal@example.net,,False
+sara.adel@contoso.com,sara.adel@contoso.com,,archive@contoso.com,False
+kareem.fathy@contoso.com,kareem.fathy@contoso.com,collect@external.example,,True
+mona.hassan@contoso.com,mona.hassan@contoso.com,,,False
+nada.kamal@contoso.com,nada.kamal@contoso.com,,,False
+youssef.ibrahim@contoso.com,youssef.ibrahim@contoso.com,,,False
+it.admin@contoso.com,it.admin@contoso.com,,,False
+reception@contoso.com,reception@contoso.com,,,False
+finance@contoso.com,finance@contoso.com,,,False
+hr@contoso.com,hr@contoso.com,,,False
